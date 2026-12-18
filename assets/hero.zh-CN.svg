@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" role="img" width="1200" height="300" viewBox="0 0 1200 300" font-family="Arial, PingFang SC, Microsoft YaHei, sans-serif">
+<title>LEH 研究预览</title>
+<rect x="0" y="0" width="1200" height="300" rx="12" fill="#0c0c0a" stroke="none"/>
+<defs><linearGradient id="metal" x2="1" y2=".55"><stop stop-color="#f8e0a3"/><stop offset=".65" stop-color="#deb465"/><stop offset="1" stop-color="#ab7f37"/></linearGradient><radialGradient id="sun"><stop stop-color="#ae7829" stop-opacity=".25"/><stop offset="1" stop-color="#ae7829" stop-opacity="0"/></radialGradient></defs><ellipse cx="839" cy="120" rx="435" ry="310" fill="url(#sun)"/><path d="M235 311 C697 283 499 36 925 -5" stroke="#e7c57d" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" fill="none" opacity="0.065"/>
+<path d="M249 311 C702 279 506 33 939 -5" stroke="#e7c57d" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" fill="none" opacity="0.069"/>
+<path d="M263 311 C707 275 513 30 953 -5" stroke="#e7c57d" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" fill="none" opacity="0.07300000000000001"/>
+<path d="M277 311 C712 271 520 27 967 -5" stroke="#e7c57d" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" fill="none" opacity="0.077"/>
+<path d="M291 311 C717 267 527 24 981 -5" stroke="#e7c57d" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" fill="none" opacity="0.081"/>
+<path d="M305 311 C722 263 534 21 995 -5" stroke="#e7c57d" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" fill="none" opacity="0.085"/>
+<path d="M319 311 C727 259 541 18 1009 -5" stroke="#e7c57d" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" fill="none" opacity="0.089"/>
+<path d="M333 311 C732 255 548 15 1023 -5" stroke="#e7c57d" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" fill="none" opacity="0.093"/>
+<path d="M347 311 C737 251 555 12 1037 -5" stroke="#e7c57d" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" fill="none" opacity="0.097"/>
+<path d="M361 311 C742 247 562 9 1051 -5" stroke="#e7c57d" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" fill="none" opacity="0.101"/>
+<path d="M375 311 C747 243 569 6 1065 -5" stroke="#e7c57d" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" fill="none" opacity="0.10500000000000001"/>
+<path d="M389 311 C752 239 576 3 1079 -5" stroke="#e7c57d" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" fill="none" opacity="0.109"/>
+<path d="M403 311 C757 235 583 0 1093 -5" stroke="#e7c57d" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" fill="none" opacity="0.113"/>
+<path d="M417 311 C762 231 590 -3 1107 -5" stroke="#e7c57d" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" fill="none" opacity="0.117"/>
+<path d="M431 311 C767 227 597 -6 1121 -5" stroke="#e7c57d" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" fill="none" opacity="0.121"/>
+<path d="M445 311 C772 223 604 -9 1135 -5" stroke="#e7c57d" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" fill="none" opacity="0.125"/>
+<path d="M459 311 C777 219 611 -12 1149 -5" stroke="#e7c57d" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" fill="none" opacity="0.129"/>
+<path d="M473 311 C782 215 618 -15 1163 -5" stroke="#e7c57d" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" fill="none" opacity="0.133"/>
+<path d="M487 311 C787 211 625 -18 1177 -5" stroke="#e7c57d" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" fill="none" opacity="0.137"/>
+<path d="M501 311 C792 207 632 -21 1191 -5" stroke="#e7c57d" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" fill="none" opacity="0.14100000000000001"/>
+<path d="M515 311 C797 203 639 -24 1205 -5" stroke="#e7c57d" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" fill="none" opacity="0.14500000000000002"/>
+<path d="M529 311 C802 199 646 -27 1219 -5" stroke="#e7c57d" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" fill="none" opacity="0.14900000000000002"/>
+<path d="M543 311 C807 195 653 -30 1233 -5" stroke="#e7c57d" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" fill="none" opacity="0.153"/>
+<path d="M557 311 C812 191 660 -33 1247 -5" stroke="#e7c57d" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" fill="none" opacity="0.157"/>
+<path d="M571 311 C817 187 667 -36 1261 -5" stroke="#e7c57d" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" fill="none" opacity="0.161"/>
+<path d="M585 311 C822 183 674 -39 1275 -5" stroke="#e7c57d" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" fill="none" opacity="0.165"/>
+<path d="M599 311 C827 179 681 -42 1289 -5" stroke="#e7c57d" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" fill="none" opacity="0.169"/>
+<path d="M613 311 C832 175 688 -45 1303 -5" stroke="#e7c57d" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" fill="none" opacity="0.173"/>
+<path d="M627 311 C837 171 695 -48 1317 -5" stroke="#e7c57d" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" fill="none" opacity="0.177"/>
+<path d="M641 311 C842 167 702 -51 1331 -5" stroke="#e7c57d" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" fill="none" opacity="0.181"/>
+<path d="M655 311 C847 163 709 -54 1345 -5" stroke="#e7c57d" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" fill="none" opacity="0.185"/>
+<rect x="48" y="46" width="68" height="68" rx="15" fill="none" stroke="#e7c57d"/>
+<rect x="62" y="63" width="40" height="7" rx="1" fill="url(#metal)" stroke="none"/>
+<rect x="73" y="77" width="29" height="7" rx="1" fill="url(#metal)" stroke="none"/>
+<rect x="84" y="91" width="18" height="7" rx="1" fill="url(#metal)" stroke="none"/>
+<text x="137" y="109" font-size="79" text-anchor="start" letter-spacing="0" font-weight="700" fill="url(#metal)">LEH</text>
+<text x="321" y="96" font-size="31" text-anchor="start" letter-spacing="0" font-weight="600" fill="#f3eee3">LiquidityEngine Harness</text>
+<text x="48" y="185" font-size="42" text-anchor="start" letter-spacing="0" font-weight="650" fill="#f3eee3">AI 决策研究与量化因子研究</text>
+<text x="49" y="242" font-size="25" text-anchor="start" letter-spacing="0" font-weight="500" fill="#cac3b4">交易知识建模    /    三个离线研究案例</text>
+<text x="766" y="84" font-size="19" text-anchor="start" letter-spacing="0" font-weight="700" fill="#e7c57d">A</text>
+<text x="800" y="84" font-size="18" text-anchor="start" letter-spacing="0" font-weight="500" fill="#cac3b4">急跌修复</text>
+<path d="M901 79H1136" stroke="#484031" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke-dasharray="2 5"/>
+<path d="M900 57l16 -1 10 5 12 -6 14 5 15 -4 16 4 10 9 8 23 9 -6 12 16 16 -10 12 6 11 -17 8 5 14 -12 12 3 14 -10 26 -5" stroke="#e7c57d" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<text x="766" y="151" font-size="19" text-anchor="start" letter-spacing="0" font-weight="700" fill="#e7c57d">B</text>
+<text x="800" y="151" font-size="18" text-anchor="start" letter-spacing="0" font-weight="500" fill="#cac3b4">冲高回落</text>
+<path d="M901 146H1136" stroke="#484031" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke-dasharray="2 5"/>
+<path d="M900 161l18 -8 13 3 19 -8 13 5 14 -12 16 4 19 -22 11 3 10 -17 9 14 12 -2 17 26 7 -6 11 15 10 -5 16 10 20 -5" stroke="#e7c57d" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<text x="766" y="229" font-size="19" text-anchor="start" letter-spacing="0" font-weight="700" fill="#e7c57d">C</text>
+<text x="800" y="229" font-size="18" text-anchor="start" letter-spacing="0" font-weight="500" fill="#cac3b4">阶梯上行</text>
+<path d="M901 224H1136" stroke="#484031" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke-dasharray="2 5"/>
+<path d="M900 249l17 -6 13 4 10 -10 15 6 15 -9 15 3 14 -12 13 3 11 -11 11 6 12 -9 11 6 19 -15 10 4 15 -14 10 3 24 -17" stroke="#e7c57d" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+</svg>

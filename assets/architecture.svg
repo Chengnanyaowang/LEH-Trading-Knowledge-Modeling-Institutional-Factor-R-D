@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" role="img" width="1200" height="994" viewBox="0 0 1200 994" font-family="Arial, PingFang SC, Microsoft YaHei, sans-serif">
+<title>LEH research architecture</title>
+<rect x="0" y="0" width="1200" height="994" rx="12" fill="#0c0c0a" stroke="none"/>
+<defs><linearGradient id="metal" x2="1" y2=".55"><stop stop-color="#f8e0a3"/><stop offset=".65" stop-color="#deb465"/><stop offset="1" stop-color="#ab7f37"/></linearGradient><radialGradient id="sun"><stop stop-color="#ae7829" stop-opacity=".25"/><stop offset="1" stop-color="#ae7829" stop-opacity="0"/></radialGradient></defs><text x="42" y="52" font-size="17" text-anchor="start" letter-spacing="2" font-weight="650" fill="#e7c57d">LEH   /   RESEARCH ARCHITECTURE</text>
+<text x="42" y="107" font-size="40" text-anchor="start" letter-spacing="0" font-weight="700" fill="#f3eee3">One set of observations, two lines of research</text>
+<rect x="42" y="142" width="1116" height="113" rx="12" fill="#211d14" stroke="#866a36"/>
+<text x="600" y="188" font-size="32" text-anchor="middle" letter-spacing="0" font-weight="650" fill="#e7c57d">Trading knowledge modeling</text>
+<text x="600" y="227" font-size="23" text-anchor="middle" letter-spacing="0" font-weight="500" fill="#cac3b4">Define the time window, units, availability and missing values</text>
+<path d="M600 255V281H311V311m-8 -9 8 9 8 -9 M600 281H889V311m-8 -9 8 9 8 -9" stroke="#e7c57d" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<rect x="42" y="322" width="538" height="356" rx="12" fill="#151513" stroke="#484031"/>
+<rect x="620" y="322" width="538" height="356" rx="12" fill="#151513" stroke="#484031"/>
+<text x="69" y="371" font-size="30" text-anchor="start" letter-spacing="0" font-weight="700" fill="#f3eee3">AI decision research</text>
+<text x="647" y="371" font-size="30" text-anchor="start" letter-spacing="0" font-weight="700" fill="#f3eee3">Quantitative factor research</text>
+<text x="69" y="407" font-size="21" text-anchor="start" letter-spacing="0" font-weight="500" fill="#e7c57d">In-house Harness   /   Scripted replay</text>
+<text x="647" y="407" font-size="21" text-anchor="start" letter-spacing="0" font-weight="500" fill="#e7c57d">Prices alone can generate a hypothesis</text>
+<path d="M69 428H551 M647 428H1129" stroke="#484031" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<rect x="69" y="444" width="34" height="32" rx="5" fill="#11110f" stroke="#b49cff"/>
+<text x="86" y="468" font-size="21" text-anchor="middle" letter-spacing="0" font-weight="700" fill="#b49cff">S</text>
+<text x="119" y="468" font-size="22" text-anchor="start" letter-spacing="0" font-weight="500" fill="#cac3b4">Market context and structure</text>
+<text x="647" y="468" font-size="22" text-anchor="start" letter-spacing="0" font-weight="700" fill="#e7c57d">A</text>
+<text x="687" y="468" font-size="22" text-anchor="start" letter-spacing="0" font-weight="500" fill="#cac3b4">Recovery from a trough</text>
+<rect x="69" y="498" width="34" height="32" rx="5" fill="#11110f" stroke="#6bd5c5"/>
+<text x="86" y="522" font-size="21" text-anchor="middle" letter-spacing="0" font-weight="700" fill="#6bd5c5">F</text>
+<text x="119" y="522" font-size="22" text-anchor="start" letter-spacing="0" font-weight="500" fill="#cac3b4">Event impact and revisions</text>
+<text x="647" y="522" font-size="22" text-anchor="start" letter-spacing="0" font-weight="700" fill="#e7c57d">B</text>
+<text x="687" y="522" font-size="22" text-anchor="start" letter-spacing="0" font-weight="500" fill="#cac3b4">Drawdown from a peak</text>
+<rect x="69" y="552" width="34" height="32" rx="5" fill="#11110f" stroke="#e7c57d"/>
+<text x="86" y="576" font-size="21" text-anchor="middle" letter-spacing="0" font-weight="700" fill="#e7c57d">T</text>
+<text x="119" y="576" font-size="22" text-anchor="start" letter-spacing="0" font-weight="500" fill="#cac3b4">Judgment using prior S and F records</text>
+<text x="647" y="576" font-size="22" text-anchor="start" letter-spacing="0" font-weight="700" fill="#e7c57d">C</text>
+<text x="687" y="576" font-size="22" text-anchor="start" letter-spacing="0" font-weight="500" fill="#cac3b4">Change in the high–low range</text>
+<path d="M69 608H551 M647 608H1129" stroke="#484031" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<text x="69" y="650" font-size="23" text-anchor="start" letter-spacing="0" font-weight="600" fill="#f3eee3">Check inputs, replies and revisions</text>
+<text x="647" y="650" font-size="23" text-anchor="start" letter-spacing="0" font-weight="600" fill="#f3eee3">Test on later samples   /   Pending</text>
+<path d="M310 678V720H399M801 720H886V678M232 678V772H388M812 772H964V678" stroke="#e7c57d" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke-dasharray="5 7"/>
+<path d="M879 688l7 -9 7 9 M225 688l7 -9 7 9" stroke="#e7c57d" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<text x="600" y="727" font-size="22" text-anchor="middle" letter-spacing="0" font-weight="500" fill="#e7c57d">Replies inspire hypotheses →</text>
+<text x="600" y="779" font-size="22" text-anchor="middle" letter-spacing="0" font-weight="500" fill="#e7c57d">← Test features as model inputs</text>
+<rect x="42" y="817" width="1116" height="140" rx="12" fill="#1c1b17" stroke="#484031"/>
+<text x="68" y="859" font-size="24" text-anchor="start" letter-spacing="0" font-weight="650" fill="#f3eee3">What you can run offline</text>
+<text x="68" y="902" font-size="22" text-anchor="start" letter-spacing="0" font-weight="500" fill="#cac3b4">Three interactive cases    /    15 scripted tasks    /    Synthetic CSVs    /    Python calculations</text>
+<text x="68" y="936" font-size="19" text-anchor="start" letter-spacing="0" font-weight="500" fill="#a49b89">No live model calls or trading connections. The production system remains private.</text>
+</svg>

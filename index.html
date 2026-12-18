@@ -1,0 +1,158 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; img-src 'self' file: data:; base-uri 'none'; form-action 'none'">
+<title>LEH · Research Preview</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#0c0c0b;color:#e7e3db;font:16px/1.75 -apple-system,BlinkMacSystemFont,'Segoe UI','PingFang SC',sans-serif}
+header{position:sticky;top:0;z-index:1;background:#11110ff5;border-bottom:1px solid #38342a}
+nav,main{max-width:1050px;margin:auto;padding:0 28px}
+nav{display:flex;align-items:center;gap:20px;min-height:66px}
+nav b{color:#f0cc83;font:700 18px Menlo,monospace;letter-spacing:.07em;margin-right:auto}
+nav b span{font:11px Menlo,monospace;color:#b4ac9b}
+a{color:#efcc87;text-decoration:none}a:hover{text-decoration:underline}
+nav a{font-size:14px;color:#c5beb0}a.active{color:#ffdf97}
+.open{border-radius:6px;background:linear-gradient(120deg,#f8dca1,#d0a24f);padding:6px 16px;color:#211a0d;font-weight:650}
+article{padding:24px 0 60px}
+.picture{display:block;margin:25px 0}.picture:first-child{margin-top:0}
+img{width:100%;display:block;border:1px solid #383327;border-radius:12px}
+h1,h2,h3{line-height:1.4;color:#f2eee6;margin:32px 0 16px}h1{font-size:clamp(24px,3vw,34px)}h2{border-top:1px solid #373329;padding-top:25px;margin-top:40px;font-size:24px}
+p{margin:15px 0}strong{color:#fff7e8}table{width:100%;border-collapse:collapse;background:#131311;font-size:15px}
+th,td{text-align:left;padding:10px 16px;border:1px solid #393529}
+th{font-size:14px;font-weight:600;background:#211e17;color:#f0d79f}
+td:first-child{min-width:136px}
+.scroll{overflow:auto;margin:22px 0}
+summary{color:#f1ce87;cursor:pointer}
+details,pre{border:1px solid #493e29;background:#1a1813;padding:14px 18px;border-radius:8px}
+code,pre{color:#efcf95;white-space:pre-wrap}
+@media(max-width:640px){nav,main{padding:0 14px}nav{gap:11px;min-height:55px}nav b span{display:none}nav a{font-size:12px}.open{padding:6px 9px}body{font-size:15px}td,th{font-size:13px;padding:8px}td:first-child{min-width:80px}h2{font-size:21px}h1{margin-top:20px}article{padding-top:15px}}
+</style></head>
+<body><header><nav><b>LEH <span> / RESEARCH PREVIEW</span></b><a id="cn" href="#zh">中文</a><a id="us" href="#en">English</a><a class="open" href="LEH-Agent-Desk.html">打开工作台 ↗</a></nav></header><main>
+<article lang="zh-CN" id="chinese"><a class="picture" href="assets/hero.zh-CN.svg"><img src="assets/hero.zh-CN.svg" alt="LEH 研究预览，三个合成案例，急跌修复、冲高回落和阶梯上行"></a>
+<h1>LEH · 同一组市场数据，两个研究问题</h1>
+<p>LEH（LiquidityEngine Harness）以<strong>交易知识建模</strong>为共同基础，并行研究 AI 决策与量化因子。我们把“波动变大了”这样的描述拆成有定义、有时间、可以复算的观测。</p>
+<div class="scroll"><table>
+<tr><th>研究方向</th><th>在案例 C 里试一试</th></tr>
+<tr><td><strong>AI 决策研究</strong></td><td>价格区间从 4 点扩大到 12 点。模型说成交量也增加了，当时有依据吗？</td></tr>
+<tr><td><strong>量化因子研究</strong></td><td>本期区间同为 12 点。从 4 点扩大而来和连续两期持平，对估计下期宽度有区别吗？</td></tr>
+</table></div>
+<h2>一分钟体验</h2>
+<p>点右上角「打开工作台」，或<a href="LEH-Agent-Desk.html">直接进入三案例回放</a>。手机可上下滑动查看图表与分析。离线使用请先完整解压下载包。</p>
+<p><strong>推荐先看 02 冲高回落。</strong> 依次点「事件」「初判」「修订」「复核」，再点下方「T2 · 对照两次判断」。看一眼输入来源，哪一席的记录换了版本？</p>
+<a class="picture" href="assets/desk.png"><img src="assets/desk.png" alt="案例 A 的离线工作台。图中标出各次任务取材的时段，右侧显示三个工作席，下方可点击任务时间线。"></a>
+<p>三个匿名产品的行情、事件和问答均为合成或预设内容。工作台回放 15 条模拟任务。图上的 P0 是观察起点，P 表示等长行情时段，时间线上的秒数用于说明任务先后。画面来自本仓的离线演示。</p>
+<div class="scroll"><table>
+<tr><th>切换</th><th>复核一次判断</th><th>用价格独立计算</th></tr>
+<tr><td><strong>1 · 急跌修复</strong></td><td>公告与简报讲的是同一次公布。为什么只触发一次事件分析？</td><td><a href="examples/A.csv">A 数据</a> · 从 100 跌到 69，再到 94，收复跌幅的 80.6%</td></tr>
+<tr><td><strong>2 · 冲高回落</strong></td><td>订单需求调查指数上期为 50 点，本期初报 56 点，后来更正为 49 点。早先的判断还能按当时的依据复查吗？</td><td><a href="examples/B.csv">B 数据</a> · 收盘从阶段高点 121 回到 96，回撤 20.7%</td></tr>
+<tr><td><strong>3 · 阶梯上行</strong></td><td>把本期量切换为 180 或 60，原请求的证据会变吗？</td><td><a href="examples/C.csv">C 数据</a> · 区间宽度从 4 到 12，变化为 +8 点</td></tr>
+</table></div>
+<p>按 <strong>1 / 2 / 3</strong> 切换案例，用 <strong>← / →</strong> 走一步，或自动回放。点击图下方时间线的色块查看当次记录。只做价格研究时，直接点「因子」即可导出合成 CSV。</p>
+<p><strong>第一次看图</strong>　点击工作台左上方「读图说明」。每根 K 线记录一个时段的开盘价、最高价、最低价和收盘价，下方量柱表示成交数量。调查指数用点表示调查结果，与产品价格和成交量分开读。</p>
+<p><strong>怎样读修订</strong>　案例 B 中，初值是本期第一次公布的数。修订后的 49 点比初值 56 点低 7 点，比上期 50 点低 1 点。50 点仅为上期读数。点击 F1 仍能看到当时的初值。</p>
+<h2>研究架构</h2>
+<a class="picture" href="assets/architecture.zh-CN.svg"><img src="assets/architecture.zh-CN.svg" alt="从交易知识建模分出两条独立路径。左侧是 Harness 协调的角色判断与复核，右侧是从价格定义特征与样本外检验设计。"></a>
+<p>实线是独立的研究路径。虚线表示两种启发。模型反复提到的现象可以成为因子假设。一个特征即使降低了估计误差，把它交给模型能否改善决策，还要另做对照。</p>
+<h2>AI 决策研究 · 找到判断发生时的依据</h2>
+<p>案例 B 中，<strong>S</strong> 记录价格背景，<strong>F</strong> 评估事件，<strong>T</strong> 结合当时可见的材料提出判断。它们是三项按需更新的职责，可以沿用早先结果。T1 引用了 S1 和 F1。调查修订后，T2 沿用 S1，改用 F2，并取得新价格。前一次记录仍可打开。</p>
+<a class="picture" href="assets/compare.png"><img src="assets/compare.png" alt="案例 B 的 T1 和 T2 对照。两次引用同一背景记录，事件版本由 F1 变为 F2。"></a>
+<p><strong>再看案例 C。</strong> 两个时段等长，高低价之差从 4 点增至 12 点。上期成交量是 100，本期量未提供。预设回答写道“区间扩大，成交量也增加了”。哪一半能证实？</p>
+<details>
+<summary>展开核对两种后补结果</summary>
+<p>后补 180，成交量增加 80%。后补 60，成交量减少 40%。两者都与当时的输入相容。当时只能核实区间扩大。即使后来数据与回答吻合，也不能补作当时的依据。</p>
+<p>在「复核」中切换两种结果，观察最后一根量柱。打开 T2 的「查看当时的模拟材料与指纹」，本期量仍为空。指纹便于核对保存的内容是否相同，无法证明模型判断正确。</p>
+</details>
+<h3>自研 Harness 做了什么</h3>
+<p>团队在已有市场分析内核上开发了任务编排、上下文组织、工作台集成和复核工具。这套运行框架让研究者能区分系统收到的信息、当次任务拿到的材料与回答中明示的判断。</p>
+<div class="scroll"><table>
+<tr><th>阶段</th><th>本例如何处理</th></tr>
+<tr><td>组织事件</td><td>A 中两份材料被规范为同一事件。B 的数值修订另存版本</td></tr>
+<tr><td>冻结输入</td><td>保存当次可见的价格、事件摘要和被引用的角色版本。新材料不会覆盖旧请求</td></tr>
+<tr><td>保存与复验</td><td>生成案例时先保留模拟返回，再解析，并用保存的返回复验。恢复时钟快照后还核对下一事件</td></tr>
+<tr><td>研究者复核</td><td>回执格式正确也可能含有无依据的陈述。人工核对事实，未记录的原因留为未知</td></tr>
+</table></div>
+<p>案例生成使用 Python 闭合窗口、事件时钟和模拟回答接口。离线页面复用 React、TypeScript 工作台组件及 Lightweight Charts。角色回答和调度顺序由教学脚本设定，浏览器不运行生产内核或调用模型。</p>
+<h2>量化因子研究 · 可复算的特征</h2>
+<p>只用高低价就能提出案例 C 的问题。固定时段、单位和可用时点，用最高价减最低价得到区间宽度。下期宽度是本例衡量未来波动的指标。</p>
+<div class="scroll"><table>
+<tr><th>合成对照</th><th>上期宽度</th><th>本期宽度</th><th>宽度变化</th><th>下期宽度</th></tr>
+<tr><td>扩大</td><td>4</td><td>12</td><td>+8</td><td>待观测</td></tr>
+<tr><td>持平</td><td>12</td><td>12</td><td>0</td><td>待观测</td></tr>
+</table></div>
+<p>先只用本期宽度估计下期宽度，再加入宽度变化。固定估计方法和时间切分，预先选定误差指标，在未参与设计的后续样本中比较。还需检验不同市场环境下的稳定性。这里演示特征计算和检验设计，因子有效性仍待验证。</p>
+<p><strong>可选复算</strong>　从解压后的仓库根目录运行 <a href="examples/recompute.py">Python 示例</a>，使用 Python 3.10 或更新版本，仅需标准库。</p>
+<pre>python3 examples/recompute.py</pre>
+<p>预期依次得到 <strong>80.6%、20.7%、+8 点、0 点</strong>。每个 CSV 含 69 行，P−44 至 P−1 提供背景，P0 至 P24 为计算区间。A 和 B 使用收盘价。C 的持平对照单独构造，CSV 保留原始合成路径，本期量为空。字段 <code>following_width</code> 是事后标签，末行留空，不能用作当期输入。</p>
+<h2>预览范围</h2>
+<p>本仓提供研究方法、离线回放、合成数据和复算脚本。生产系统、专有策略、真实运行记录与交易接口留在内部。示例不提供交易信号、投资建议或收益证明。AI 辅助制作。图表由 TradingView Lightweight Charts™ 提供，组件署名和许可见工作台底部「说明与组件署名」。</p>
+<p><strong>欢迎反馈</strong>　哪个案例让你改变了最初的判断？如果只增加一个对照变量，你会选什么？</p></article><article lang="en" id="english" hidden><a class="picture" href="assets/hero.svg"><img src="assets/hero.svg" alt="LEH Research Preview. Three synthetic cases cover a recovery, a reversal and a rising market with missing volume."></a>
+<h1>LEH · One market observation, two research questions</h1>
+<p>LEH (LiquidityEngine Harness) uses <strong>trading knowledge modeling</strong> to study AI decisions and quantitative factors. We turn statements like “volatility rose” into observations with a definition, a time of availability and a calculation anyone can check.</p>
+<div class="scroll"><table>
+<tr><th>Research area</th><th>Try it in Case C</th></tr>
+<tr><td><strong>AI decision research</strong></td><td>The price range widened from 4 to 12 points. The model said volume rose too. What evidence did it have?</td></tr>
+<tr><td><strong>Quantitative factor research</strong></td><td>Given a range of 12 points, does knowing whether it rose from 4 or stayed at 12 help estimate the next range?</td></tr>
+</table></div>
+<h2>One-minute tour</h2>
+<p><a href="LEH-Agent-Desk.html">Open the replay</a> and scroll to explore the chart and analysis. Workbench controls are in Chinese. For offline use, extract the full download first.</p>
+<p><strong>Start with 02, the reversal.</strong> Select 事件 (event), 初判 (initial judgment), 修订 (revision), then 复核 (review). Click T2 · 对照两次判断 to compare both judgments. Which input changed version?</p>
+<a class="picture" href="assets/desk.png"><img src="assets/desk.png" alt="Case A in the offline workbench. Markers identify the data cutoff for each task. The three roles appear on the right and the timeline opens individual records."></a>
+<p>All prices, releases and replies are synthetic or scripted. The workbench replays 15 simulated tasks across three anonymous products. P0 is the observation anchor. P denotes an equal-length market interval. The timeline uses simulated seconds to illustrate task order. The screenshots show this offline demo.</p>
+<div class="scroll"><table>
+<tr><th>Key and case</th><th>Review a judgment</th><th>Calculate a feature from prices alone</th></tr>
+<tr><td><strong>1 · Drop and recovery</strong></td><td>A bulletin repeats a release. Why is there only one event assessment?</td><td><a href="examples/A.csv">A data</a> · A decline from 100 to 69 followed by a close of 94 recovers 80.6% of the drop</td></tr>
+<tr><td><strong>2 · Rally and reversal</strong></td><td>The order demand index was 50 last period. This period’s first reading of 56 is revised to 49. Can we still inspect the evidence for the earlier judgment?</td><td><a href="examples/B.csv">B data</a> · A fall from the peak close of 121 to 96 gives a 20.7% drawdown</td></tr>
+<tr><td><strong>3 · Rising market</strong></td><td>Reveal a volume of 180 or 60. Does either change the evidence in the original request?</td><td><a href="examples/C.csv">C data</a> · The range rose from 4 to 12, a change of +8 points</td></tr>
+</table></div>
+<p>Press <strong>1 / 2 / 3</strong> to switch cases. Use <strong>← / →</strong> to step through or select 自动回放 (autoplay). Click a colored bar on the timeline to inspect a task. For price research, go straight to 因子 (factors) and export the synthetic CSV.</p>
+<p><strong>Reading the chart</strong>　Open 读图说明 (chart guide) at the top left. Each candle shows one interval’s open, high, low and close. Bars below show units traded. The survey index measures a separate observation in index points.</p>
+<p><strong>Reading a revision</strong>　In B, the revised 49 is 7 points below the first release of 56 for the same period and 1 point below the previous period’s 50. Here 50 is simply the previous reading. Open F1 to see the original release.</p>
+<h2>Research architecture</h2>
+<a class="picture" href="assets/architecture.svg"><img src="assets/architecture.svg" alt="Trading knowledge modeling supports two independent paths. The Harness coordinates role assessments and review. A separate path defines price features and designs out-of-sample tests."></a>
+<p>Solid lines show independent research paths. Dashed lines indicate ideas worth testing. Recurring observations in model replies can inspire a feature. Even if a feature reduces estimation error, whether it improves AI decisions requires a separate comparison.</p>
+<h2>AI decision research · Recover the evidence available at the time</h2>
+<p>In Case B, <strong>S</strong> describes market context, <strong>F</strong> assesses events and <strong>T</strong> makes a judgment from the available evidence. Each role updates as needed and can reuse earlier results. T1 cites S1 and F1. After the revision, T2 keeps S1, switches to F2 and receives a new price. The earlier record remains accessible.</p>
+<a class="picture" href="assets/compare.png"><img src="assets/compare.png" alt="T1 and T2 in Case B. The market context stays at S1 while the event record changes from F1 to F2."></a>
+<p><strong>Now try Case C.</strong> Over equal intervals the high minus the low rose from 4 to 12 points. Previous volume was 100. Current volume was missing. The scripted reply says “The range widened and volume increased.” Which claim can you verify?</p>
+<details>
+<summary>Compare the two possible outcomes</summary>
+<p>A later reading of 180 means volume rose 80%. A reading of 60 means it fell 40%. Both outcomes fit the original input. Only the wider range was verifiable at the time. A later match cannot supply evidence retroactively.</p>
+<p>In 复核 (review), switch between the two outcomes and watch the last volume bar. Open T2 and expand 查看当时的模拟材料与指纹 (input and fingerprint). Current volume remains empty. A fingerprint helps check that saved content is unchanged. It cannot establish the accuracy of a judgment.</p>
+</details>
+<h3>What our in-house Harness does</h3>
+<p>Our team built task orchestration, context assembly, workbench integration and review tools on an existing market analysis core. The Harness lets researchers distinguish what the system collected, what each task received and what the reply actually claimed.</p>
+<div class="scroll"><table>
+<tr><th>Stage</th><th>How the example works</th></tr>
+<tr><td>Organize events</td><td>In A, two reports are mapped to one event. In B, the revised value gets its own version</td></tr>
+<tr><td>Freeze inputs</td><td>Save the visible prices, event summary and referenced role versions for each task. Later data leaves earlier requests intact</td></tr>
+<tr><td>Preserve and recheck</td><td>During case generation, capture simulated replies before parsing and reparse the saved bytes. Check the next event after restoring a clock snapshot</td></tr>
+<tr><td>Review claims</td><td>A well-formed reply can contain unsupported claims. Researchers check the facts and leave undocumented reasons unknown</td></tr>
+</table></div>
+<p>The cases were generated with Python window aggregation, an event clock and a mock response interface. The offline page reuses React and TypeScript workbench components and Lightweight Charts. Task order and replies are scripted. The browser makes no model calls and runs no production trading engine.</p>
+<h2>Quantitative factor research · Recompute the features</h2>
+<p>Highs and lows alone are enough to pose the question in Case C. Fix the interval, units and cutoff, then subtract the low from the high. The next range is our measure of future volatility in this example.</p>
+<div class="scroll"><table>
+<tr><th>Synthetic comparison</th><th>Previous range</th><th>Current range</th><th>Change</th><th>Next range</th></tr>
+<tr><td>Widening</td><td>4</td><td>12</td><td>+8</td><td>Pending</td></tr>
+<tr><td>Flat</td><td>12</td><td>12</td><td>0</td><td>Pending</td></tr>
+</table></div>
+<p>Estimate the next range using the current range alone, then add the change in range. Keep the estimator and chronological split fixed. Choose an error metric in advance and compare on later observations held out from design. Check stability across market conditions. The examples demonstrate feature calculations and test design. Predictive value remains unverified.</p>
+<p><strong>Optional calculation</strong>　Run the <a href="examples/recompute.py">Python example</a> from the extracted repository root with Python 3.10 or later. It uses only the standard library.</p>
+<pre>python3 examples/recompute.py</pre>
+<p>Expect <strong>80.6%, 20.7%, +8 points and 0 points</strong> in that order. Each CSV has 69 rows. P−44 through P−1 provide background. Calculations cover P0 through P24. A and B use closes. C's flat control is constructed separately. Its CSV retains the original synthetic path and leaves current volume empty. The field <code>following_width</code> is a future label, blank on the last row. Exclude it from current inputs.</p>
+<h2>Preview scope</h2>
+<p>This repository provides research methods, an offline replay, synthetic data and a calculation script. The production system, proprietary strategies, real run records and trading interfaces remain private. These examples provide no trading signals, investment advice or evidence of returns. Created with AI assistance. Charts use TradingView Lightweight Charts™. See 说明与组件署名 in the workbench footer for credits and third-party licenses.</p>
+<p><strong>Feedback welcome</strong>　Which case changed your initial judgment? If you could add one control variable, what would you choose?</p></article>
+</main><script>
+function show(){
+const en=location.hash==='#en'
+document.documentElement.lang=en?'en':'zh-CN'
+document.getElementById('chinese').hidden=en
+document.getElementById('english').hidden=!en
+document.getElementById('cn').classList.toggle('active',!en)
+document.getElementById('us').classList.toggle('active',en)
+document.querySelector('.open').textContent=en?'Open replay ↗':'打开工作台 ↗'
+window.scrollTo(0,0)
+}
+window.addEventListener('hashchange',show);show()
+</script></body></html>

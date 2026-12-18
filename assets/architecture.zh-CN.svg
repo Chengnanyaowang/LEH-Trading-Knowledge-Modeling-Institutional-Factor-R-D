@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" role="img" width="1200" height="994" viewBox="0 0 1200 994" font-family="Arial, PingFang SC, Microsoft YaHei, sans-serif">
+<title>LEH 研究架构</title>
+<rect x="0" y="0" width="1200" height="994" rx="12" fill="#0c0c0a" stroke="none"/>
+<defs><linearGradient id="metal" x2="1" y2=".55"><stop stop-color="#f8e0a3"/><stop offset=".65" stop-color="#deb465"/><stop offset="1" stop-color="#ab7f37"/></linearGradient><radialGradient id="sun"><stop stop-color="#ae7829" stop-opacity=".25"/><stop offset="1" stop-color="#ae7829" stop-opacity="0"/></radialGradient></defs><text x="42" y="52" font-size="17" text-anchor="start" letter-spacing="2" font-weight="650" fill="#e7c57d">LEH   /   RESEARCH ARCHITECTURE</text>
+<text x="42" y="107" font-size="40" text-anchor="start" letter-spacing="0" font-weight="700" fill="#f3eee3">同一组观测，两条独立的研究路径</text>
+<rect x="42" y="142" width="1116" height="113" rx="12" fill="#211d14" stroke="#866a36"/>
+<text x="600" y="188" font-size="32" text-anchor="middle" letter-spacing="0" font-weight="650" fill="#e7c57d">交易知识建模</text>
+<text x="600" y="227" font-size="23" text-anchor="middle" letter-spacing="0" font-weight="500" fill="#cac3b4">定义时间窗口、单位、可用时点与缺失状态</text>
+<path d="M600 255V281H311V311m-8 -9 8 9 8 -9 M600 281H889V311m-8 -9 8 9 8 -9" stroke="#e7c57d" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<rect x="42" y="322" width="538" height="356" rx="12" fill="#151513" stroke="#484031"/>
+<rect x="620" y="322" width="538" height="356" rx="12" fill="#151513" stroke="#484031"/>
+<text x="69" y="371" font-size="30" text-anchor="start" letter-spacing="0" font-weight="700" fill="#f3eee3">AI 决策研究</text>
+<text x="647" y="371" font-size="30" text-anchor="start" letter-spacing="0" font-weight="700" fill="#f3eee3">量化因子研究</text>
+<text x="69" y="407" font-size="21" text-anchor="start" letter-spacing="0" font-weight="500" fill="#e7c57d">自研 Harness   /   固定问答回放</text>
+<text x="647" y="407" font-size="21" text-anchor="start" letter-spacing="0" font-weight="500" fill="#e7c57d">仅用价格也能提出假设</text>
+<path d="M69 428H551 M647 428H1129" stroke="#484031" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<rect x="69" y="444" width="34" height="32" rx="5" fill="#11110f" stroke="#b49cff"/>
+<text x="86" y="468" font-size="21" text-anchor="middle" letter-spacing="0" font-weight="700" fill="#b49cff">S</text>
+<text x="119" y="468" font-size="23" text-anchor="start" letter-spacing="0" font-weight="500" fill="#cac3b4">市场背景与结构</text>
+<text x="647" y="468" font-size="22" text-anchor="start" letter-spacing="0" font-weight="700" fill="#e7c57d">A</text>
+<text x="687" y="468" font-size="23" text-anchor="start" letter-spacing="0" font-weight="500" fill="#cac3b4">低点后的跌幅修复比例</text>
+<rect x="69" y="498" width="34" height="32" rx="5" fill="#11110f" stroke="#6bd5c5"/>
+<text x="86" y="522" font-size="21" text-anchor="middle" letter-spacing="0" font-weight="700" fill="#6bd5c5">F</text>
+<text x="119" y="522" font-size="23" text-anchor="start" letter-spacing="0" font-weight="500" fill="#cac3b4">事件影响与修订</text>
+<text x="647" y="522" font-size="22" text-anchor="start" letter-spacing="0" font-weight="700" fill="#e7c57d">B</text>
+<text x="687" y="522" font-size="23" text-anchor="start" letter-spacing="0" font-weight="500" fill="#cac3b4">高位回撤幅度</text>
+<rect x="69" y="552" width="34" height="32" rx="5" fill="#11110f" stroke="#e7c57d"/>
+<text x="86" y="576" font-size="21" text-anchor="middle" letter-spacing="0" font-weight="700" fill="#e7c57d">T</text>
+<text x="119" y="576" font-size="23" text-anchor="start" letter-spacing="0" font-weight="500" fill="#cac3b4">结合可见的 S、F 记录形成判断</text>
+<text x="647" y="576" font-size="22" text-anchor="start" letter-spacing="0" font-weight="700" fill="#e7c57d">C</text>
+<text x="687" y="576" font-size="23" text-anchor="start" letter-spacing="0" font-weight="500" fill="#cac3b4">高低价区间的宽度变化</text>
+<path d="M69 608H551 M647 608H1129" stroke="#484031" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<text x="69" y="650" font-size="23" text-anchor="start" letter-spacing="0" font-weight="600" fill="#f3eee3">核对当次输入、回答与版本变化</text>
+<text x="647" y="650" font-size="23" text-anchor="start" letter-spacing="0" font-weight="600" fill="#f3eee3">后续样本检验   /   结果待验证</text>
+<path d="M310 678V720H399M801 720H886V678M232 678V772H388M812 772H964V678" stroke="#e7c57d" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke-dasharray="5 7"/>
+<path d="M879 688l7 -9 7 9 M225 688l7 -9 7 9" stroke="#e7c57d" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<text x="600" y="727" font-size="22" text-anchor="middle" letter-spacing="0" font-weight="500" fill="#e7c57d">判断记录启发因子假设 →</text>
+<text x="600" y="779" font-size="22" text-anchor="middle" letter-spacing="0" font-weight="500" fill="#e7c57d">← 特征对决策的影响另测</text>
+<rect x="42" y="817" width="1116" height="140" rx="12" fill="#1c1b17" stroke="#484031"/>
+<text x="68" y="859" font-size="24" text-anchor="start" letter-spacing="0" font-weight="650" fill="#f3eee3">本仓可离线体验</text>
+<text x="68" y="902" font-size="22" text-anchor="start" letter-spacing="0" font-weight="500" fill="#cac3b4">三个交互案例    /    15 条模拟任务    /    合成 CSV    /    Python 特征复算</text>
+<text x="68" y="936" font-size="19" text-anchor="start" letter-spacing="0" font-weight="500" fill="#a49b89">无需实时模型与交易连接。生产系统保留在内部。</text>
+</svg>
