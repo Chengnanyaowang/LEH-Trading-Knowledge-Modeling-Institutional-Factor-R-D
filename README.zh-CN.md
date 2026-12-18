@@ -1,4 +1,4 @@
-[English](README.md) · **简体中文** · [下载离线包](https://github.com/Chengnanyaowang/LEH-Trading-Knowledge-Modeling-Institutional-Factor-R-D/archive/refs/heads/main.zip) · [复算代码](examples/recompute.py) · [架构图](assets/architecture.zh-CN.svg)
+[English](README.md) · **简体中文** · [**在线体验工作台**](https://chengnanyaowang.github.io/LEH-Trading-Knowledge-Modeling-Institutional-Factor-R-D/LEH-Agent-Desk.html) · [导览](https://chengnanyaowang.github.io/LEH-Trading-Knowledge-Modeling-Institutional-Factor-R-D/) · [下载离线包](https://github.com/Chengnanyaowang/LEH-Trading-Knowledge-Modeling-Institutional-Factor-R-D/archive/refs/heads/main.zip) · [复算代码](examples/recompute.py) · [架构图](assets/architecture.zh-CN.svg)
 
 ![LEH 研究预览，三个合成案例，急跌修复、冲高回落和阶梯上行](assets/hero.zh-CN.svg)
 

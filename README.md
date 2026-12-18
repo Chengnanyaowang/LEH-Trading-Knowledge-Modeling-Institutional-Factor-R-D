@@ -1,4 +1,4 @@
-**English** · [简体中文](README.zh-CN.md) · [Download ZIP](https://github.com/Chengnanyaowang/LEH-Trading-Knowledge-Modeling-Institutional-Factor-R-D/archive/refs/heads/main.zip) · [Python example](examples/recompute.py) · [Architecture](assets/architecture.svg)
+**English** · [简体中文](README.zh-CN.md) · [**Try the replay**](https://chengnanyaowang.github.io/LEH-Trading-Knowledge-Modeling-Institutional-Factor-R-D/LEH-Agent-Desk.html) · [Guide](https://chengnanyaowang.github.io/LEH-Trading-Knowledge-Modeling-Institutional-Factor-R-D/#en) · [Download ZIP](https://github.com/Chengnanyaowang/LEH-Trading-Knowledge-Modeling-Institutional-Factor-R-D/archive/refs/heads/main.zip) · [Python example](examples/recompute.py) · [Architecture](assets/architecture.svg)
 
 ![LEH Research Preview. Three synthetic cases cover a recovery, a reversal and a rising market with missing volume.](assets/hero.svg)
 
