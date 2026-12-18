@@ -6,6 +6,8 @@
 
 LEH (LiquidityEngine Harness) uses **trading knowledge modeling** to study AI decisions and quantitative factors. We turn statements like “volatility rose” into observations with a definition, a time of availability and a calculation anyone can check.
 
+**LEH in 60 seconds**　·　[▶ English](https://youtu.be/YlI0n5WkK_4)　/　[▶ 中文版](https://youtu.be/0vOMgvHdC6Q)　·　YouTube
+
 | Research area | Try it in Case C |
 | --- | --- |
 | **AI decision research** | The price range widened from 4 to 12 points. The model said volume rose too. What evidence did it have? |

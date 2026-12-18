@@ -6,6 +6,8 @@
 
 LEH（LiquidityEngine Harness）以**交易知识建模**为共同基础，并行研究 AI 决策与量化因子。我们把“波动变大了”这样的描述拆成有定义、有时间、可以复算的观测。
 
+**60 秒了解 LEH**　·　[▶ 中文版](https://youtu.be/0vOMgvHdC6Q)　/　[▶ English](https://youtu.be/YlI0n5WkK_4)　·　YouTube
+
 | 研究方向 | 在案例 C 里试一试 |
 | --- | --- |
 | **AI 决策研究** | 价格区间从 4 点扩大到 12 点。模型说成交量也增加了，当时有依据吗？ |
